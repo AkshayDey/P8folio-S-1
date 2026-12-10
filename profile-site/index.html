@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal Portfolio Site Development</title>
+<meta name="description" content="Replace this with one sentence about who you are and what you do. It appears in Google search results." data-i18n-content="meta.desc">
+<meta property="og:title" content="Personal Portfolio Site Development">
+<meta property="og:description" content="Replace this with one sentence about who you are and what you do.">
+<meta property="og:image" content="images/portrait.jpg">
+<meta name="theme-color" content="#064E3B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- Language switch: English text is written in this file; Bangla text lives in translations.js -->
+<script src="../profile-site/translations.js" defer></script>
+<script src="../profile-site/script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top" data-i18n="brand">Your Name</a>
+    <nav aria-label="Main">
+      <ul class="menu">
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#work" data-i18n="nav.work">Work</a></li>
+        <li><a href="#roles" data-i18n="nav.roles">Roles</a></li>
+        <li><a href="#videos" data-i18n="nav.videos">Videos</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" class="lang-btn" data-lang="bn" lang="bn">বাংলা</button>
+      <button type="button" class="lang-btn" data-lang="en" lang="en">English</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker" data-i18n="hero.kicker">Advocate, High Court Division &middot; Your City</span>
+          <h1 data-i18n="hero.name">Your Full Name</h1>
+          <p class="intro" data-i18n="hero.intro">Write two sentences here: what you do, who you help, and how long you have been doing it. Keep it plain and specific.</p>
+          <div class="actions">
+            <a class="btn crimson" href="https://wa.me/8801XXXXXXXXX" data-i18n="hero.whatsapp">Message on WhatsApp</a>
+            <a class="btn outline" href="#contact" data-i18n="hero.chamber">Chamber address</a>
+          </div>
+        </div>
+        <!-- Put your photo at images/portrait.jpg (about 800 x 1000 px, under 200 KB) -->
+        <div class="portrait-frame">
+          <img src="images/portrait.jpg" alt="Portrait of Your Full Name" data-i18n-alt="hero.alt" width="380" height="475">
+        </div>
+      </div>
+
+      <dl class="facts">
+        <div class="fact"><dt data-i18n="fact.current.label">Currently</dt><dd data-i18n="fact.current.value">Your current position</dd></div>
+        <div class="fact"><dt data-i18n="fact.practice.label">Practice</dt><dd data-i18n="fact.practice.value">Courts you appear in</dd></div>
+        <div class="fact"><dt data-i18n="fact.since.label">Since</dt><dd data-i18n="fact.since.value">Year you started</dd></div>
+        <div class="fact"><dt data-i18n="fact.lang.label">Languages</dt><dd data-i18n="fact.lang.value">Bangla, English</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section white">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="about.eyebrow">About</p>
+      <h2 class="section-title" data-i18n="about.title">Background and education</h2>
+      <p class="lede" data-i18n="about.lede">A short paragraph about your path: where you studied, where you started, and what you focus on today.</p>
+      <div class="grid">
+        <div class="card">
+          <h3 data-i18n="edu.title">Education</h3>
+          <ul class="list-clean">
+            <li data-i18n="edu.1">LL.B (Hons), Your University</li>
+            <li data-i18n="edu.2">LL.M, Your University</li>
+            <li data-i18n="edu.3">Diploma or certificate, Your Institute</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-i18n="mem.title">Memberships</h3>
+          <ul class="list-clean">
+            <li data-i18n="mem.1">Bar association or council name</li>
+            <li data-i18n="mem.2">Professional body name</li>
+            <li data-i18n="mem.3">Club or organisation name</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="section">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="work.eyebrow">Practice areas</p>
+      <h2 class="section-title" data-i18n="work.title">What I handle</h2>
+      <p class="lede" data-i18n="work.lede">List the kinds of cases and documents you take on, so a visitor knows within seconds whether you can help.</p>
+      <div class="chips">
+        <span class="chip" data-i18n="chip.1">Criminal cases</span>
+        <span class="chip" data-i18n="chip.2">Civil cases</span>
+        <span class="chip" data-i18n="chip.3">Land and property</span>
+        <span class="chip" data-i18n="chip.4">Family law</span>
+        <span class="chip" data-i18n="chip.5">Cheque dishonour (NI Act)</span>
+        <span class="chip" data-i18n="chip.6">Writ petitions</span>
+        <span class="chip" data-i18n="chip.7">Legal notices and drafting</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROLES -->
+  <section id="roles" class="section white">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="roles.eyebrow">Roles</p>
+      <h2 class="section-title" data-i18n="roles.title">Positions and responsibilities</h2>
+      <ol class="roles">
+        <li>
+          <span class="when" data-i18n="role.1.when">2024 &ndash; present</span>
+          <div class="what"><strong data-i18n="role.1.title">Your current position</strong><span data-i18n="role.1.org">Organisation or court</span></div>
+        </li>
+        <li>
+          <span class="when" data-i18n="role.2.when">2022 &ndash; present</span>
+          <div class="what"><strong data-i18n="role.2.title">Another role or committee post</strong><span data-i18n="role.2.org">Association name</span></div>
+        </li>
+        <li>
+          <span class="when" data-i18n="role.3.when">2020</span>
+          <div class="what"><strong data-i18n="role.3.title">Founder, your organisation</strong><span data-i18n="role.3.org">What it does in one line</span></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- AWARDS -->
+  <section class="section rose">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="awards.eyebrow">Recognition</p>
+      <h2 class="section-title" data-i18n="awards.title">Awards and honours</h2>
+      <div class="grid">
+        <div class="card award"><span class="year" data-i18n="award.1.year">2023</span><h3 data-i18n="award.name">Award name</h3><p data-i18n="award.desc">Who gave it and why.</p></div>
+        <div class="card award"><span class="year" data-i18n="award.2.year">2021</span><h3 data-i18n="award.name">Award name</h3><p data-i18n="award.desc">Who gave it and why.</p></div>
+        <div class="card award"><span class="year" data-i18n="award.3.year">2019</span><h3 data-i18n="award.name">Award name</h3><p data-i18n="award.desc">Who gave it and why.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos" class="section white">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="videos.eyebrow">Videos</p>
+      <h2 class="section-title" data-i18n="videos.title">Talks and TV appearances</h2>
+      <p class="lede" data-i18n="videos.lede">Each card links to YouTube. Paste your own video links into the <code>href</code> of each card.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="meta" data-i18n="video.1.meta">TV talk show</span>
+          <h3 data-i18n="video.title">Video title goes here</h3>
+          <p data-i18n="video.desc">One sentence on what the video covers.</p>
+          <a class="more" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener" data-i18n="video.link">Watch on YouTube &rarr;</a>
+        </article>
+        <article class="card">
+          <span class="meta" data-i18n="video.2.meta">Legal explainer</span>
+          <h3 data-i18n="video.title">Video title goes here</h3>
+          <p data-i18n="video.desc">One sentence on what the video covers.</p>
+          <a class="more" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener" data-i18n="video.link">Watch on YouTube &rarr;</a>
+        </article>
+        <article class="card">
+          <span class="meta" data-i18n="video.3.meta">Event speech</span>
+          <h3 data-i18n="video.title">Video title goes here</h3>
+          <p data-i18n="video.desc">One sentence on what the video covers.</p>
+          <a class="more" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener" data-i18n="video.link">Watch on YouTube &rarr;</a>
+        </article>
+      </div>
+      <!-- To play a video on the page instead of linking out, replace a card with:
+      <iframe width="100%" style="aspect-ratio:16/9;border:0;border-radius:10px" loading="lazy"
+        src="https://www.youtube.com/embed/VIDEO_ID" title="Video title" allowfullscreen></iframe> -->
+    </div>
+  </section>
+
+  <!-- PRESS -->
+  <section class="section rose">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="press.eyebrow">In the news</p>
+      <h2 class="section-title" data-i18n="press.title">Press coverage</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="meta" data-i18n="press.meta">Newspaper name &middot; Date</span>
+          <h3 data-i18n="press.headline">Headline of the report</h3>
+          <p data-i18n="press.desc">One sentence summary of the story.</p>
+          <a class="more" href="https://example.com/article" target="_blank" rel="noopener" data-i18n="press.link">Read the report &rarr;</a>
+        </article>
+        <article class="card">
+          <span class="meta" data-i18n="press.meta">Newspaper name &middot; Date</span>
+          <h3 data-i18n="press.headline">Headline of the report</h3>
+          <p data-i18n="press.desc">One sentence summary of the story.</p>
+          <a class="more" href="https://example.com/article" target="_blank" rel="noopener" data-i18n="press.link">Read the report &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section emerald">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+      <h2 class="section-title" data-i18n="contact.title">Chambers</h2>
+      <div class="contact">
+        <address data-i18n="chamber.1"><strong>Main chamber</strong>Chamber or firm name<br>Room no., building, area<br>City, postcode</address>
+        <address data-i18n="chamber.2"><strong>High Court chamber</strong>Chamber or firm name<br>Room no., building<br>Dhaka</address>
+      </div>
+      <p class="direct">
+        <a href="tel:+8801XXXXXXXXX">01XXX-XXXXXX</a>
+        <a href="https://wa.me/8801XXXXXXXXX" data-i18n="link.whatsapp">WhatsApp</a>
+        <a href="mailto:you@example.com">you@example.com</a>
+        <a href="https://www.facebook.com/yourpage" target="_blank" rel="noopener" data-i18n="link.facebook">Facebook</a>
+        <a href="https://www.youtube.com/@yourchannel" target="_blank" rel="noopener" data-i18n="link.youtube">YouTube</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap" data-i18n="footer">&copy; 2026 Your Full Name. All rights reserved.</div>
+</footer>
+
+</body>
+</html>

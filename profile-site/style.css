@@ -28,7 +28,7 @@ p { margin: 0; }
 
 /* Header */
 .header { background: var(--emerald); color: #fff; border-bottom: 2px solid var(--crimson); position: sticky; top: 0; z-index: 50; }
-.nav-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+.nav-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-block: 12px; }
 .brand { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: #fff; text-decoration: none; }
 .menu { display: flex; flex-wrap: wrap; gap: 14px; list-style: none; margin: 0; padding: 0; font-size: 14px; font-weight: 500; }
 .menu a { color: var(--mint); text-decoration: none; }
@@ -109,3 +109,25 @@ p { margin: 0; }
   .section { padding: 40px 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Language switch */
+.lang { display: inline-flex; border: 1px solid rgba(255,255,255,.45); border-radius: 8px; overflow: hidden; }
+.lang-btn { font: inherit; font-size: 14px; font-weight: 600; padding: 6px 14px; background: transparent; color: var(--mint); border: 0; cursor: pointer; }
+.lang-btn + .lang-btn { border-left: 1px solid rgba(255,255,255,.45); }
+.lang-btn:hover { background: rgba(255,255,255,.12); color: #fff; }
+.lang-btn[aria-pressed="true"] { background: #fff; color: var(--emerald); }
+.lang-btn:focus-visible { outline: 3px solid #FCA5A5; outline-offset: -3px; }
+
+/* Bangla: wider line spacing, and no letter-spacing or capitals (spacing breaks joined Bangla letters) */
+html[lang="bn"] body { line-height: 1.8; }
+html[lang="bn"] .eyebrow,
+html[lang="bn"] .kicker,
+html[lang="bn"] .fact dt,
+html[lang="bn"] .card .meta { letter-spacing: 0; text-transform: none; }
+
+@media (max-width: 560px) {
+  .nav-bar { row-gap: 8px; }
+  .brand { order: 1; }
+  .lang { order: 2; }
+  .nav-bar nav { order: 3; flex-basis: 100%; }
+}
