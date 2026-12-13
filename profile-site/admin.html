@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Content Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+<!-- Supabase library (pinned to one exact version), then the connection settings, then the admin code -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js" defer></script>
+<script src="config.js" defer></script>
+<script src="admin.js" defer></script>
+</head>
+<body class="admin">
+
+<header class="admin-bar">
+  <div class="admin-inner bar-row">
+    <strong>Content manager</strong>
+    <span class="spacer"></span>
+    <span id="who" class="who"></span>
+    <button id="signout" type="button" class="link light" hidden>Sign out</button>
+  </div>
+</header>
+
+<main class="admin-inner">
+  <p id="notice" class="notice" role="status" hidden></p>
+
+  <section id="setup-missing" hidden>
+    <h1>Connect to Supabase first</h1>
+    <p>This page needs your Supabase project details. Open <code>src/config.ts</code>, replace the project URL and the publishable key, run <code>npm run build</code>, and reload this page. The README has the full steps.</p>
+  </section>
+
+  <section id="login" hidden>
+    <h1>Sign in</h1>
+    <form id="login-form" class="form narrow">
+      <div class="field">
+        <label class="label" for="login-email">Email</label>
+        <input id="login-email" name="email" type="email" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label class="label" for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <div class="form-actions">
+        <button id="login-submit" type="submit" class="btn">Sign in</button>
+      </div>
+    </form>
+  </section>
+
+  <section id="app" hidden>
+    <div id="tabs" class="tabs" role="tablist" aria-label="Content types"></div>
+    <div id="panel"></div>
+  </section>
+</main>
+
+</body>
+</html>

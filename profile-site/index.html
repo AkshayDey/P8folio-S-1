@@ -12,10 +12,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<!-- Language switch: English text is written in this file; Bangla text lives in translations.js -->
-<script src="../profile-site/translations.js" defer></script>
-<script src="../profile-site/script.js" defer></script>
+<link rel="stylesheet" href="/profile-site/style.css">
+<!-- Language switch: English text is written in this file; Bangla text lives in translations.js.
+     content.js loads the changing lists (videos, news, awards...) from Supabase; see config.js -->
+<!-- <script src="/profile-site/admin.js" defer></script> -->
+<script src= "config.js" defer></script>
+<script src= "translations.js" defer></script>
+<script src= "script.js" defer></script>
+<script src= "content.js" defer></script>
 </head>
 <body>
 
@@ -101,7 +105,7 @@
       <p class="eyebrow" data-i18n="work.eyebrow">Practice areas</p>
       <h2 class="section-title" data-i18n="work.title">What I handle</h2>
       <p class="lede" data-i18n="work.lede">List the kinds of cases and documents you take on, so a visitor knows within seconds whether you can help.</p>
-      <div class="chips">
+      <div class="chips" data-cms="practice_areas">
         <span class="chip" data-i18n="chip.1">Criminal cases</span>
         <span class="chip" data-i18n="chip.2">Civil cases</span>
         <span class="chip" data-i18n="chip.3">Land and property</span>
@@ -118,7 +122,7 @@
     <div class="wrap">
       <p class="eyebrow" data-i18n="roles.eyebrow">Roles</p>
       <h2 class="section-title" data-i18n="roles.title">Positions and responsibilities</h2>
-      <ol class="roles">
+      <ol class="roles" data-cms="roles">
         <li>
           <span class="when" data-i18n="role.1.when">2024 &ndash; present</span>
           <div class="what"><strong data-i18n="role.1.title">Your current position</strong><span data-i18n="role.1.org">Organisation or court</span></div>
@@ -140,7 +144,7 @@
     <div class="wrap">
       <p class="eyebrow" data-i18n="awards.eyebrow">Recognition</p>
       <h2 class="section-title" data-i18n="awards.title">Awards and honours</h2>
-      <div class="grid">
+      <div class="grid" data-cms="awards">
         <div class="card award"><span class="year" data-i18n="award.1.year">2023</span><h3 data-i18n="award.name">Award name</h3><p data-i18n="award.desc">Who gave it and why.</p></div>
         <div class="card award"><span class="year" data-i18n="award.2.year">2021</span><h3 data-i18n="award.name">Award name</h3><p data-i18n="award.desc">Who gave it and why.</p></div>
         <div class="card award"><span class="year" data-i18n="award.3.year">2019</span><h3 data-i18n="award.name">Award name</h3><p data-i18n="award.desc">Who gave it and why.</p></div>
@@ -154,7 +158,7 @@
       <p class="eyebrow" data-i18n="videos.eyebrow">Videos</p>
       <h2 class="section-title" data-i18n="videos.title">Talks and TV appearances</h2>
       <p class="lede" data-i18n="videos.lede">Each card links to YouTube. Paste your own video links into the <code>href</code> of each card.</p>
-      <div class="grid">
+      <div class="grid" data-cms="videos">
         <article class="card">
           <span class="meta" data-i18n="video.1.meta">TV talk show</span>
           <h3 data-i18n="video.title">Video title goes here</h3>
@@ -185,7 +189,7 @@
     <div class="wrap">
       <p class="eyebrow" data-i18n="press.eyebrow">In the news</p>
       <h2 class="section-title" data-i18n="press.title">Press coverage</h2>
-      <div class="grid">
+      <div class="grid" data-cms="news">
         <article class="card">
           <span class="meta" data-i18n="press.meta">Newspaper name &middot; Date</span>
           <h3 data-i18n="press.headline">Headline of the report</h3>

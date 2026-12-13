@@ -8,6 +8,6 @@
     "noEmitOnError": true,
     "types": []
   },
-  "include": ["src"],
+  "include": ["src", "profile-site/script.js", "profile-site/translations.js"],
   "exclude": ["node_modules"]
 }

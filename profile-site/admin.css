@@ -1,0 +1,61 @@
+/* Styles for admin.html only. Colors and fonts come from the variables in style.css. */
+[hidden] { display: none !important; }
+
+.admin-inner { max-width: 860px; margin: 0 auto; padding-inline: 18px; }
+main.admin-inner { padding-block: 28px 64px; }
+.admin h1 { font-family: var(--font-display); font-size: 1.6rem; color: var(--emerald); margin-bottom: 12px; }
+.admin h2 { font-family: var(--font-display); font-size: 1.25rem; color: var(--emerald); }
+
+.admin-bar { background: var(--emerald); color: #fff; border-bottom: 2px solid var(--crimson); }
+.bar-row { display: flex; align-items: center; gap: 14px; min-height: 56px; flex-wrap: wrap; }
+.spacer { flex: 1; }
+.who { color: var(--mint); font-size: .92rem; overflow-wrap: anywhere; }
+
+.notice { margin: 0 0 18px; padding: 12px 14px; border-radius: 8px; border: 1px solid var(--border); background: #fff; }
+.notice.ok { border-color: #6ee7b7; background: #ecfdf5; color: #064e3b; }
+.notice.error { border-color: #fca5a5; background: #fef2f2; color: #7f1d1d; }
+
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid var(--border); margin-bottom: 22px; }
+.tab { font: inherit; font-weight: 600; background: none; border: 0; border-bottom: 3px solid transparent; padding: 10px 14px; color: var(--muted); cursor: pointer; }
+.tab:hover { color: var(--emerald); }
+.tab[aria-selected="true"] { color: var(--emerald); border-bottom-color: var(--crimson); }
+
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+
+.rows { list-style: none; margin: 0; padding: 0; background: #fff; border: 1px solid var(--border); border-radius: 12px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding: 14px 16px; border-bottom: 1px solid var(--border); }
+.row:last-child { border-bottom: 0; }
+.row-text { display: flex; flex-direction: column; min-width: 0; flex: 1 1 260px; }
+.row-text strong { overflow-wrap: anywhere; }
+.empty { padding: 18px 16px; color: var(--muted); }
+.muted { color: var(--muted); }
+.small { font-size: .85rem; }
+
+.actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.ask { font-weight: 600; color: var(--crimson); }
+.pill { font: inherit; font-size: .8rem; font-weight: 700; padding: 3px 12px; border-radius: 999px; border: 1px solid; cursor: pointer; }
+.pill.on { background: #ecfdf5; color: #065f46; border-color: #6ee7b7; }
+.pill.off { background: #f3f4f6; color: #4b5563; border-color: #d1d5db; }
+
+.link { font: inherit; font-weight: 600; background: none; border: 0; padding: 0; color: var(--emerald); cursor: pointer; text-decoration: underline; }
+.link.danger { color: var(--crimson); }
+.link.light { color: #fff; }
+.link:disabled, .pill:disabled, .btn:disabled { opacity: .55; cursor: default; }
+
+.form { display: flex; flex-direction: column; gap: 18px; background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+.form.narrow { max-width: 420px; }
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.label { font-weight: 600; }
+.req { color: var(--crimson); }
+.hint { color: var(--muted); font-size: .85rem; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.pair label { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.tag { font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+html[lang="bn"] .tag { letter-spacing: 0; }
+.form input[type="text"], .form input[type="url"], .form input[type="email"], .form input[type="password"], .form input[type="number"], .form textarea {
+  font: inherit; width: 100%; padding: 9px 11px; border: 1px solid #b8c4bd; border-radius: 8px; background: #fff; color: var(--ink);
+}
+.form textarea { resize: vertical; }
+.form input:focus-visible, .form textarea:focus-visible { outline: 3px solid var(--crimson); outline-offset: 1px; }
+.field.check label { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
+.form-actions { display: flex; align-items: center; gap: 18px; }
