@@ -138,3 +138,93 @@ html:not([lang="bn"]) .l[lang="bn"] { display: none; }
 
 /* Hide database-driven sections for a moment while they load, so example text does not flash */
 .cms-loading [data-cms] { visibility: hidden; }
+
+/* Visiting card section */
+.card-all {
+  margin-top: 18px;
+}
+
+.vcards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 22px;
+  margin-top: 22px;
+}
+
+.vcard {
+  margin: 0;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.vcard figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.vcard figcaption strong {
+  color: var(--emerald);
+  font-size: 1.05rem;
+}
+
+.vcard figcaption .meta {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--crimson);
+}
+
+.vcard-img {
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(6, 78, 59, .14);
+}
+
+.vcard-img img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 7 / 4;
+  object-fit: contain;
+}
+
+.vcard-img.missing {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 7 / 4;
+  color: var(--muted);
+  font-size: .9rem;
+  padding: 16px;
+  text-align: center;
+}
+
+.vcard-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn.outline-dark {
+  background: transparent;
+  color: var(--emerald) !important;
+  border: 1px solid var(--emerald);
+}
+
+.btn.outline-dark:hover {
+  background: var(--mint);
+}
+
+html[lang="bn"] .vcard figcaption .meta {
+  letter-spacing: 0;
+  text-transform: none;
+}
